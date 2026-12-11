@@ -10,7 +10,7 @@ permalink: /blogroll
 ### [Dynomight](https://dynomight.net/)
 
 My favorite effortposter and listposter in the history of effortposters and listposters. Some of my favorite Dynomight effortposts and listposts include:
-- [DumPy: NumPy expect it's OK if you're dum](https://dynomight.net/dumpy/) (holy effortpost)
+- [DumPy: NumPy except it's OK if you're dum](https://dynomight.net/dumpy/) (holy effortpost)
 - [Underrated reasons to be thankful](https://dynomight.net/thanks) (and its many sequels)
 - [Things to argue about over the holidays instead of politics](https://dynomight.net/arguments/) (and its sequels)
 
@@ -42,8 +42,7 @@ I really enjoy his takes and reflections on life. Kinda comfy. Favorite posts:
 ### [Aceso Under Glass](https://acesounderglass.com/)
 
 A very enjoyable mix of posts on life and effortposts. Some of my favorites:
-- [Power Buys You Distance From The Crime](https://acesounderglass.com/2019/08/01/power-buys-you-distance-from-the-crime/)
-- [EA Vegan Advocacy is not truthseeking, and it’s everyone’s problem](https://acesounderglass.com/2023/09/28/ea-vegan-advocacy-is-not-truthseeking-and-its-everyones-problem/)
+- [Power Buys You Distance From The Crime](https://acesounderglass.com/2019/08/01/power-buys-you-distance-from-the-crime/) - [EA Vegan Advocacy is not truthseeking, and it’s everyone’s problem](https://acesounderglass.com/2023/09/28/ea-vegan-advocacy-is-not-truthseeking-and-its-everyones-problem/)
 
 ### [Tynan](https://tynan.com/)
 
