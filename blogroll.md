@@ -64,5 +64,5 @@ Favorite posts:
 ### [ChinAI](https://chinai.substack.com/)
 
 ### [Cold Window Newsletter](https://coldwindow.substack.com/)
-A great blog filling an important niche—takes on modern Chinese literature for a Western audience. Unfortunately I haven't read any Chinese literature lately. 11th grade me would be so disappointed.
+A great blog filling an important niche: takes on modern Chinese literature for a Western audience. Unfortunately I haven't read any Chinese literature lately. 11th grade me would be so disappointed.
 
